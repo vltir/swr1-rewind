@@ -3,7 +3,7 @@ import vue from '@vitejs/plugin-vue'
 
 export default defineConfig({
     plugins: [vue()],
-    base: '/SWR1-Rewind/',
+    base: '/swr1-rewind/',
     server: {
         proxy: {
             // Jede Anfrage, die mit '/swr-proxy' beginnt...
