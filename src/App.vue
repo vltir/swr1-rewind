@@ -1,7 +1,7 @@
 <script setup>
 import { ref, onMounted, computed } from 'vue'
 import { Vue3Lottie } from 'vue3-lottie'
-import discoAnimation from '../public/disco.json'
+import discoAnimation from './assets/disco.json'
 
 // --- ZUSTAND ---
 const songs = ref([])
